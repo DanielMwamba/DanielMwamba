@@ -1,7 +1,7 @@
-# Daniel Mwamba
+### Hi, I'm Daniel 👋
 
-<img src="terminal.svg" alt='$ git commit -m "build things that solve problems"' />
+I'm a software engineer. I love solving problems, and code is how I do it.
 
-Software engineer. Full-stack developer at [STREAMEEX](https://landing.streameex.com).
+Currently a full-stack developer at [STREAMEEX](https://landing.streameex.com).
 
-[danielmwamba.com](https://danielmwamba.com) · [LinkedIn](https://www.linkedin.com/in/daniel-mwamba-802862286)
+[Website](https://danielmwamba.com) · [LinkedIn](https://www.linkedin.com/in/daniel-mwamba-802862286)
